@@ -6,7 +6,7 @@ A clickable prototype for tracking constituent casework, scheduling, letters and
 
 ## Try it
 
-1. Open **https://jlgsfca.github.io/d10-desk-prototype/** and choose **Take the tour** (22 short stops) or **Explore**.
+1. Open **https://jlgsfca.github.io/d10-desk-prototype/** and choose **Take the tour** (23 short stops) or **Explore**.
 2. Switch **Viewing as** to see another person's work.
 3. Use **Reset** to start over. On a phone it is under **More**.
 
